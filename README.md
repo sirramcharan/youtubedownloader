@@ -2,8 +2,13 @@
 
 A simple and elegant web application to download YouTube videos in MP3 or MP4 format with quality options.
 
+**Available in 2 versions:**
+- **Streamlit** - Easy cloud deployment with public URL (recommended for quick start)
+- **Flask** - Full-featured API with multiple deployment options
+
 ![YouTube Downloader](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![Flask](https://img.shields.io/badge/Flask-3.0.0-green.svg)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.28.0-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ## ✨ Features
@@ -20,9 +25,24 @@ A simple and elegant web application to download YouTube videos in MP3 or MP4 fo
 
 ## 🚀 Quick Start
 
+### Option 1: Streamlit (Easiest - Get a Public URL!)
+
+**Deploy to Streamlit Cloud in 3 minutes:**
+
+1. Go to https://share.streamlit.io/
+2. Sign in with GitHub
+3. Click "New app" and select this repo
+4. Main file: `streamlit_app.py`
+5. Click "Deploy"
+6. **Get your public URL!** 🎉
+
+See [**STREAMLIT_README.md**](STREAMLIT_README.md) for detailed instructions.
+
+### Option 2: Flask (Full-Featured)
+
 **Want to get started immediately?** Check out the [**QUICKSTART.md**](QUICKSTART.md) guide for step-by-step instructions!
 
-### Deploy in 1-Click:
+#### Deploy in 1-Click:
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sirramcharan/youtubedownloader)
 
